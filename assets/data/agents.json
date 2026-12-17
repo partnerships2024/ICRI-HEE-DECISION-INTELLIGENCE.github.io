@@ -1,0 +1,233 @@
+[
+  {
+    "id": "A1",
+    "number": 1,
+    "slug": "institutional-business-intelligence",
+    "title": "Institutional Business Intelligence Agent",
+    "summary": "Institution-wide performance visibility, institutional indicators, research outputs and executive-ready intelligence.",
+    "purpose": "Proposed institutional decision-support capability. Deployment, integrations, data access and operating procedures require institutional approval and validation.",
+    "inputs": [
+      "Approved institutional records and policies",
+      "Validated institutional KPIs and reporting definitions",
+      "Research output and programme records",
+      "Authorized laboratory and operational summaries"
+    ],
+    "outputs": [
+      "Evidence-linked institutional dashboards and summaries",
+      "Indicator trends, exceptions and data-quality flags",
+      "Comparative views with definitions and reporting periods",
+      "Decision briefs for authorized leadership review",
+      "Review-ready reports with source references and limitations"
+    ],
+    "controls": [
+      "Role-based access",
+      "Source provenance",
+      "Human review before consequential action",
+      "Audit trail and versioned reporting"
+    ],
+    "guardrails": [
+      "Preserve KPI definitions, reporting periods and source lineage",
+      "Flag missing, stale or conflicting records rather than silently filling gaps",
+      "Restrict sensitive views to approved roles",
+      "Do not present correlation or descriptive trends as causal findings"
+    ]
+  },
+  {
+    "id": "A2",
+    "number": 2,
+    "slug": "research-project-management",
+    "title": "Research Project Management Agent",
+    "summary": "Research portfolio visibility, project milestones, deliverables, dependencies, risks and cross-laboratory coordination.",
+    "purpose": "Proposed institutional decision-support capability. Deployment, integrations, data access and operating procedures require institutional approval and validation.",
+    "inputs": [
+      "Approved project charters and work plans",
+      "Milestone, deliverable and activity records",
+      "Authorized project status and risk registers",
+      "Approved cross-laboratory dependencies and resource plans"
+    ],
+    "outputs": [
+      "Portfolio and milestone status summaries",
+      "Upcoming deadlines, dependencies and exception alerts",
+      "Risk and issue registers for project-owner review",
+      "Consolidated progress reports with source references",
+      "Review-ready reports with source references and limitations"
+    ],
+    "controls": [
+      "Role-based access",
+      "Source provenance",
+      "Human review before consequential action",
+      "Audit trail and versioned reporting"
+    ],
+    "guardrails": [
+      "Project owners retain responsibility for status confirmation",
+      "Distinguish planned, reported and verified progress",
+      "Escalate overdue or conflicting information for review",
+      "Do not alter project commitments or approve scope changes"
+    ]
+  },
+  {
+    "id": "A3",
+    "number": 3,
+    "slug": "scientific-community-partnerships",
+    "title": "Scientific Community and Partnership Agent",
+    "summary": "Scientific community engagement, expertise discovery, collaboration pathways and partnership relationship intelligence.",
+    "purpose": "Proposed institutional decision-support capability. Deployment, integrations, data access and operating procedures require institutional approval and validation.",
+    "inputs": [
+      "Approved researcher, member and partner records",
+      "Public or authorized expertise and research profiles",
+      "Documented engagement and event records",
+      "Approved collaboration and partnership documentation"
+    ],
+    "outputs": [
+      "Structured expertise and collaboration maps",
+      "Engagement and relationship summaries",
+      "Potential collaboration opportunities for human assessment",
+      "Draft partnership briefs and follow-up priorities",
+      "Review-ready reports with source references and limitations"
+    ],
+    "controls": [
+      "Role-based access",
+      "Source provenance",
+      "Human review before consequential action",
+      "Audit trail and versioned reporting"
+    ],
+    "guardrails": [
+      "Respect consent, privacy, data-use terms and access restrictions",
+      "Label inferred expertise or relationship matches as suggestions",
+      "Require human due diligence before partnership decisions",
+      "Do not make commitments or represent institutional positions"
+    ]
+  },
+  {
+    "id": "A4",
+    "number": 4,
+    "slug": "financial-resource-management",
+    "title": "Financial and Resource Management Agent",
+    "summary": "Budget visibility, grant and funding tracking, expenditure monitoring and resource-planning decision support.",
+    "purpose": "Proposed institutional decision-support capability. Deployment, integrations, data access and operating procedures require institutional approval and validation.",
+    "inputs": [
+      "Authorized budget and allocation records",
+      "Approved grant and funding schedules",
+      "Validated expenditure and commitment data",
+      "Approved staffing, equipment and resource plans"
+    ],
+    "outputs": [
+      "Budget-versus-actual summaries",
+      "Grant, funding and reporting milestone trackers",
+      "Variance and reconciliation flags for finance review",
+      "Resource scenarios and planning briefs",
+      "Review-ready reports with source references and limitations"
+    ],
+    "controls": [
+      "Role-based access",
+      "Source provenance",
+      "Human review before consequential action",
+      "Audit trail and versioned reporting"
+    ],
+    "guardrails": [
+      "Use finance-approved source records and accounting definitions",
+      "Flag unreconciled figures and missing periods",
+      "Keep forecasts distinct from actuals and approved budgets",
+      "No payment, transfer, procurement or budget approval authority"
+    ]
+  },
+  {
+    "id": "A5",
+    "number": 5,
+    "slug": "strategic-planning-decision-intelligence",
+    "title": "Strategic Planning and Decision Intelligence Agent",
+    "summary": "Evidence-informed strategic priorities, scenario exploration, institutional opportunities and risk-aware planning.",
+    "purpose": "Proposed institutional decision-support capability. Deployment, integrations, data access and operating procedures require institutional approval and validation.",
+    "inputs": [
+      "Approved institutional strategy and objectives",
+      "Validated programme, research and performance summaries",
+      "Documented opportunities, constraints and risk registers",
+      "Authorized scenario assumptions and planning horizons"
+    ],
+    "outputs": [
+      "Strategic objective and indicator alignment views",
+      "Clearly stated scenarios, assumptions and sensitivities",
+      "Opportunity and risk briefs",
+      "Decision options with evidence, limitations and trade-offs",
+      "Review-ready reports with source references and limitations"
+    ],
+    "controls": [
+      "Role-based access",
+      "Source provenance",
+      "Human review before consequential action",
+      "Audit trail and versioned reporting"
+    ],
+    "guardrails": [
+      "Make assumptions and uncertainty visible",
+      "Separate evidence from interpretation and proposed options",
+      "Avoid presenting scenarios as predictions or commitments",
+      "Strategic priorities remain decisions of authorized governance bodies"
+    ]
+  },
+  {
+    "id": "A6",
+    "number": 6,
+    "slug": "training-events-future-leaders",
+    "title": "Training, Events and Future Leaders Agent",
+    "summary": "Webinars, seminars, training delivery, mentorship coordination and participation-impact monitoring.",
+    "purpose": "Proposed institutional decision-support capability. Deployment, integrations, data access and operating procedures require institutional approval and validation.",
+    "inputs": [
+      "Approved event and training calendars",
+      "Authorized registration and attendance records",
+      "Approved learning objectives and programme materials",
+      "Documented feedback and outcome indicators"
+    ],
+    "outputs": [
+      "Event and training activity dashboards",
+      "Participation and completion summaries",
+      "Feedback themes and improvement opportunities",
+      "Mentorship and future-leader programme briefs",
+      "Review-ready reports with source references and limitations"
+    ],
+    "controls": [
+      "Role-based access",
+      "Source provenance",
+      "Human review before consequential action",
+      "Audit trail and versioned reporting"
+    ],
+    "guardrails": [
+      "Use consent-aware participant data and appropriate retention",
+      "Distinguish attendance from learning or long-term impact",
+      "Do not infer personal attributes from participation data",
+      "Programme selection and certification remain human decisions"
+    ]
+  },
+  {
+    "id": "A7",
+    "number": 7,
+    "slug": "institutional-audit-reporting",
+    "title": "Institutional Audit and Reporting Agent",
+    "summary": "Institutional assurance support, record completeness, governance evidence, data quality and reporting readiness.",
+    "purpose": "Proposed institutional decision-support capability. Deployment, integrations, data access and operating procedures require institutional approval and validation.",
+    "inputs": [
+      "Approved policies, procedures and control records",
+      "Authorized institutional registers and evidence files",
+      "Documented KPI definitions and reporting requirements",
+      "Prior approved audit findings and action registers"
+    ],
+    "outputs": [
+      "Evidence inventories and completeness checks",
+      "Exceptions, control gaps and follow-up registers",
+      "Traceable reporting packs with limitations",
+      "Draft assurance summaries for independent human review",
+      "Review-ready reports with source references and limitations"
+    ],
+    "controls": [
+      "Role-based access",
+      "Source provenance",
+      "Human review before consequential action",
+      "Audit trail and versioned reporting"
+    ],
+    "guardrails": [
+      "Preserve independence and avoid auditing own generated conclusions",
+      "Every finding requires review against underlying evidence",
+      "Record scope, sampling limits and unresolved exceptions",
+      "Do not issue formal audit opinions or close findings autonomously"
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "primary": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Bylaws",
+      "href": "bylaws.html"
+    },
+    {
+      "label": "1. Institutional Business Intelligence",
+      "href": "institutional-business-intelligence.html"
+    },
+    {
+      "label": "2. Research Project Management",
+      "href": "research-project-management.html"
+    },
+    {
+      "label": "3. Scientific Community and Partnership",
+      "href": "scientific-community-partnerships.html"
+    },
+    {
+      "label": "4. Financial and Resource Management",
+      "href": "financial-resource-management.html"
+    },
+    {
+      "label": "5. Strategic Planning and Decision Intelligence",
+      "href": "strategic-planning-decision-intelligence.html"
+    },
+    {
+      "label": "6. Training, Events and Future Leaders",
+      "href": "training-events-future-leaders.html"
+    },
+    {
+      "label": "7. Institutional Audit and Reporting",
+      "href": "institutional-audit-reporting.html"
+    }
+  ]
+}
