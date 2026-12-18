@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "label": "Overview",
+      "href": "index.html"
+    },
+    {
+      "label": "Five agents",
+      "href": "index.html#agents"
+    },
+    {
+      "label": "Bylaws",
+      "href": "bylaws.html"
+    },
+    {
+      "label": "Research roadmap",
+      "href": "research-roadmap.html"
+    }
+  ]
+}

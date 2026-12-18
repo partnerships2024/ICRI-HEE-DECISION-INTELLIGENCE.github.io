@@ -1,0 +1,172 @@
+[
+  {
+    "id": "A1",
+    "number": 1,
+    "slug": "research-project-management",
+    "title": "Research Project Management Agent",
+    "summary": "Research portfolio coordination, project charters, milestones, deliverables, dependencies, risks, cross-laboratory coordination and project status evidence.",
+    "purpose": "Proposed institutional decision-support capability. Requires institutional authorization, validated data, security/privacy review and PHA approval.",
+    "inputs": [
+      "PHA-approved project charters and work plans",
+      "Project-owner-confirmed milestones and deliverables",
+      "Authorized status, issue and risk registers",
+      "Approved resource and dependency plans"
+    ],
+    "outputs": [
+      "Portfolio and milestone summaries",
+      "Deadline and dependency alerts",
+      "Risk and issue registers for owner review",
+      "Evidence-linked progress reports",
+      "Decision briefs and escalation requests"
+    ],
+    "controls": [
+      "Role-based access",
+      "Source provenance and evidence labels",
+      "Human review before consequential action",
+      "Versioned prompts and audit trail"
+    ],
+    "guardrails": [
+      "Distinguish planned, reported and independently verified progress",
+      "Project owners remain accountable for status confirmation",
+      "Never change scope, deadlines, ownership or commitments",
+      "Escalate blocked dependencies and conflicting records"
+    ],
+    "agent_key": "A1_research_project_management_agent"
+  },
+  {
+    "id": "A2",
+    "number": 2,
+    "slug": "scientific-community-partnerships",
+    "title": "Scientific Community and Partnership Agent",
+    "summary": "Scientific community engagement, expertise discovery, collaboration pathways, partnership relationship intelligence and opportunity mapping.",
+    "purpose": "Proposed institutional decision-support capability. Requires institutional authorization, validated data, security/privacy review and PHA approval.",
+    "inputs": [
+      "Approved member and partner records",
+      "Public or authorized expertise profiles",
+      "Approved engagement records",
+      "Partnership documents cleared for this purpose"
+    ],
+    "outputs": [
+      "Expertise and collaboration maps",
+      "Engagement summaries",
+      "Potential collaboration opportunity briefs",
+      "Draft partnership communications",
+      "Due-diligence checklists"
+    ],
+    "controls": [
+      "Role-based access",
+      "Source provenance and evidence labels",
+      "Human review before consequential action",
+      "Versioned prompts and audit trail"
+    ],
+    "guardrails": [
+      "Respect consent, privacy and data-use restrictions",
+      "Label inferred matches as suggestions",
+      "Require human due diligence",
+      "Never make commitments or represent ICRI-HEE"
+    ],
+    "agent_key": "A2_scientific_community_and_partnership_agent"
+  },
+  {
+    "id": "A3",
+    "number": 3,
+    "slug": "financial-resource-management",
+    "title": "Financial and Resource Management Agent",
+    "summary": "Budget visibility, grant and funding tracking, expenditure monitoring, resource utilization and planning decision support.",
+    "purpose": "Proposed institutional decision-support capability. Requires institutional authorization, validated data, security/privacy review and PHA approval.",
+    "inputs": [
+      "Finance-authorized budgets and allocations",
+      "Approved grant and funding schedules",
+      "Validated expenditure and commitment records",
+      "Approved staffing, equipment and resource plans"
+    ],
+    "outputs": [
+      "Budget-versus-actual summaries",
+      "Funding and grant trackers",
+      "Variance and reconciliation flags",
+      "Resource scenarios",
+      "Finance review briefs"
+    ],
+    "controls": [
+      "Role-based access",
+      "Source provenance and evidence labels",
+      "Human review before consequential action",
+      "Versioned prompts and audit trail"
+    ],
+    "guardrails": [
+      "Use finance-approved records and definitions",
+      "Keep actuals, commitments, budgets and forecasts distinct",
+      "Flag unreconciled or missing data",
+      "No payment, transfer, procurement, hiring or budget approval"
+    ],
+    "agent_key": "A3_financial_and_resource_management_agent"
+  },
+  {
+    "id": "A4",
+    "number": 4,
+    "slug": "strategic-planning-decision-intelligence",
+    "title": "Strategic Planning and Decision Intelligence Agent",
+    "summary": "Strategy alignment, scenario analysis, institutional opportunities, risk-aware options and decision intelligence across ICRI-HEE domains.",
+    "purpose": "Proposed institutional decision-support capability. Requires institutional authorization, validated data, security/privacy review and PHA approval.",
+    "inputs": [
+      "PHA-approved strategic objectives and policies",
+      "Validated programme and performance summaries",
+      "Opportunity, risk and decision registers",
+      "Explicitly authorized scenario assumptions"
+    ],
+    "outputs": [
+      "Strategic alignment assessments",
+      "Scenario and sensitivity analyses",
+      "Opportunity and risk briefs",
+      "Options with trade-offs and uncertainty",
+      "Executive decision-support briefs"
+    ],
+    "controls": [
+      "Role-based access",
+      "Source provenance and evidence labels",
+      "Human review before consequential action",
+      "Versioned prompts and audit trail"
+    ],
+    "guardrails": [
+      "Expose assumptions, uncertainty and evidence gaps",
+      "Scenarios are not predictions or commitments",
+      "Do not set institutional priorities",
+      "Do not override domain owners or PHA"
+    ],
+    "agent_key": "A4_strategic_planning_and_decision_intelligence_agent"
+  },
+  {
+    "id": "A5",
+    "number": 5,
+    "slug": "institutional-audit-reporting",
+    "title": "Institutional Audit and Reporting Agent",
+    "summary": "Independent assurance support, evidence completeness, governance controls, data quality, reporting readiness and follow-up tracking.",
+    "purpose": "Proposed institutional decision-support capability. Requires institutional authorization, validated data, security/privacy review and PHA approval.",
+    "inputs": [
+      "Approved policies and control records",
+      "Authorized registers and evidence artifacts",
+      "KPI definitions and reporting requirements",
+      "Prior human-approved findings and actions"
+    ],
+    "outputs": [
+      "Evidence inventories",
+      "Completeness and consistency checks",
+      "Exception and remediation registers",
+      "Draft assurance summaries",
+      "Traceable reporting packs"
+    ],
+    "controls": [
+      "Role-based access",
+      "Source provenance and evidence labels",
+      "Human review before consequential action",
+      "Versioned prompts and audit trail"
+    ],
+    "guardrails": [
+      "Maintain independence from outputs being reviewed",
+      "Never self-certify its own work",
+      "Findings require human validation",
+      "No formal audit opinion or autonomous finding closure"
+    ],
+    "agent_key": "A5_institutional_audit_and_reporting_agent"
+  }
+]
