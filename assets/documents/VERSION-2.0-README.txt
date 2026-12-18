@@ -1,5 +1,0 @@
-ICRI-HEE PROPOSED BYLAWS — VERSION 2.0
-
-These files replace the Version 1.0 Bylaws draft previously included in this website package. Version 2.0 is aligned to the seven-agent Institutional Decision Intelligence System and adds reserved human authority, agent-specific boundaries, evidence labels, approval gates, lifecycle controls, traceability, data protection, incident response and independent assurance provisions.
-
-STATUS: PROPOSED DRAFT — NOT ADOPTED. This is not legal advice. Complete Schedule C and obtain jurisdiction-specific legal review and formal approval before use as operative bylaws.
